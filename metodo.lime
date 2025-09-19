@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.3">
+    <config>
+          <recursos>$C:\Programa educativo\</recursos>
+        <idioma>0</idioma>
+        <licencia></licencia>
+          <corfondo>8080FF</corfondo>
+        <corbanda>8080FF</corbanda>
+        <cornavega>000000</cornavega>
+        <cormensaxes>000000</cormensaxes>
+          <cortexto>FF0000</cortexto>
+          <titulo>Metodologías Activas</titulo>
+          <informe>0</informe>
+          <botonson>0</botonson>
+          <maximizar>0</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="\" modo="1" >Muy bien</correcto>
+        <incorrecto son="\" modo="1" >No es correcto</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>4</tipo>
+              <modo>1</modo>
+              <sopa enun="Aprendizaje basado en ..... (ABP)">problemas</sopa>
+              <sopa enun="Aprendizaje basado en juego o ...">gamificado</sopa>
+              <sopa enun="Aula invertida o ... classroom">flipped</sopa>
+              <sopa enun="Educación personalizada y ...">adaptativa</sopa>
+              <enunciado>1</enunciado>
+              <colorea>0</colorea>
+              <cadro>0</cadro>
+              <fondo>abcdefghijklmnopqrstuvwxyz</fondo>
+        </paxina>
+    </libro>
+</lim>
